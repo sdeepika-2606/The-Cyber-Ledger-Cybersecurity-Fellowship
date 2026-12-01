@@ -1,0 +1,63 @@
+INVESTIGATION CONCLUSION
+========================
+
+Incident: Suspected Admin Account Compromise
+Affected Host: SRV-01
+IP Address: 192.168.56.10
+Incident Date: 27 November 2026
+
+1. Investigation Summary
+------------------------
+Four simulated log sources were examined:
+- Authentication Logs
+- Network Logs
+- System Logs
+- Security Alerts
+
+A total of 48 log entries were analysed.
+
+2. Major Findings
+-----------------
+- 12 failed and 6 successful authentication events.
+- 9 failed authentication attempts originated from
+  203.0.113.50.
+- The same source IP successfully authenticated as admin
+  twice.
+- Privileged activity was recorded.
+- Access to /etc/shadow was successful.
+- An unknown process was started.
+- Three outbound HTTPS connections were observed.
+- Two internal SMB connections were recorded.
+- Six security alerts were identified.
+
+3. Incident Assessment
+---------------------
+The evidence indicates suspicious SSH authentication
+followed by successful admin access and potentially
+unauthorized privileged activity.
+
+The unknown process and unusual network connections
+require additional forensic examination.
+
+4. Investigation Limitations
+----------------------------
+- The logs are simulated educational evidence.
+- No packet captures or file hashes were provided.
+- The unknown process could not be identified.
+- Data exfiltration and lateral compromise were not proven.
+- External IP indicators belong to documentation-only
+  address ranges and are not real threat intelligence.
+
+5. Final Conclusion
+-------------------
+The incident is classified as a suspected admin account
+compromise involving suspicious authentication, privileged
+activity and unusual network communication.
+
+Further forensic investigation and the recommended
+containment actions are necessary to establish the full
+scope and impact.
+
+Investigation Status: Initial Analysis Completed
+
+Note: This is a simulated educational investigation.

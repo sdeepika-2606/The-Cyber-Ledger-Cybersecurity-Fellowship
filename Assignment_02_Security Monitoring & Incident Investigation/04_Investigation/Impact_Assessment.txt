@@ -1,0 +1,62 @@
+INCIDENT IMPACT ASSESSMENT
+==========================
+
+Affected Host:
+SRV-01 (192.168.56.10)
+
+Incident Date:
+27 November 2026
+
+1. Confidentiality Impact
+-------------------------
+- The admin account accessed /etc/shadow.
+- Sensitive authentication information may have been exposed.
+- Three outbound HTTPS connections were observed.
+- Actual data exfiltration is not confirmed.
+
+Impact Level: HIGH (Potential)
+
+2. Integrity Impact
+--------------------
+- An unknown process was started after admin authentication.
+- Unauthorized system changes may have occurred.
+- No confirmed file modification or system alteration is
+  available in the collected logs.
+
+Impact Level: MEDIUM (Potential)
+
+3. Availability Impact
+----------------------
+- No service outage or system shutdown was recorded.
+- No evidence of denial-of-service activity was identified.
+
+Impact Level: LOW (Observed Evidence)
+
+4. Account Security Impact
+--------------------------
+- Multiple failed SSH authentication attempts occurred.
+- The admin account successfully authenticated from a
+  suspicious external source IP.
+- Privileged activity was subsequently recorded.
+
+Impact Level: HIGH (Potential)
+
+5. Network Security Impact
+--------------------------
+- Unusual outbound HTTPS connections were observed.
+- Internal SMB connections were recorded.
+- Lateral movement or external command-and-control activity
+  has not been confirmed.
+
+Impact Level: MEDIUM (Potential)
+
+6. Overall Assessment
+---------------------
+The primary concern is possible compromise of the admin
+account on SRV-01.
+
+The incident presents potential confidentiality and
+integrity risks. Further forensic investigation is required
+to determine the actual impact and scope.
+
+Note: This is a simulated educational investigation.

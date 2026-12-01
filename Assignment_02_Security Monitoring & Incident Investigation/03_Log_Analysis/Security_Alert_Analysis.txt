@@ -1,0 +1,55 @@
+SECURITY ALERT ANALYSIS
+=======================
+
+Log File: Security_Alerts.log
+Total Alerts: 6
+
+1. Alert Severity Distribution
+------------------------------
+CRITICAL: 2
+HIGH: 2
+MEDIUM: 2
+
+2. Critical Alerts
+------------------
+09:02:50 - Suspicious successful login
+User: admin
+Source IP: 203.0.113.50
+
+09:04:40 - Sensitive file access
+User: admin
+File: /etc/shadow
+
+3. High Severity Alerts
+-----------------------
+09:01:05 - Multiple failed login attempts
+Source IP: 203.0.113.50
+
+09:04:20 - Privileged access
+User: admin
+Host: SRV-01
+
+4. Medium Severity Alerts
+------------------------
+09:05:30 - Unusual outbound HTTPS connection
+Destination: 198.51.100.77
+Port: 443
+
+09:10:10 - Repeated authentication failures
+User: backup
+Source IP: 203.0.113.50
+
+5. Key Findings
+---------------
+- Two critical alerts were generated during the investigation.
+- Admin account activity triggered three alerts.
+- Sensitive file access and privileged access require investigation.
+- Unusual outbound communication was detected.
+
+6. Assessment
+-------------
+The alerts indicate a potentially serious security incident
+involving suspicious authentication, privileged activity,
+sensitive file access and unusual outbound communication.
+
+Note: This is a simulated educational investigation.

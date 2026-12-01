@@ -1,0 +1,14 @@
+2026-11-27 09:02:46 SYS_LOGIN user=admin src_ip=203.0.113.50 host=SRV-01 event=interactive_login
+2026-11-27 09:03:40 SYS_COMMAND user=admin host=SRV-01 command="whoami" result=executed
+2026-11-27 09:03:55 SYS_COMMAND user=admin host=SRV-01 command="id" result=executed
+2026-11-27 09:04:15 SYS_PRIVILEGE user=admin host=SRV-01 action=sudo_attempt result=success
+2026-11-27 09:04:32 SYS_FILE_ACCESS user=admin host=SRV-01 file=/etc/shadow action=read result=success
+2026-11-27 09:05:12 SYS_PROCESS user=admin host=SRV-01 process=unknown_process result=started
+2026-11-27 09:06:30 SYS_LOGOUT user=admin host=SRV-01 event=logout
+2026-11-27 09:07:40 SYS_LOGIN user=employee01 src_ip=192.168.56.20 host=SRV-01 event=interactive_login
+2026-11-27 09:08:15 SYS_COMMAND user=employee01 host=SRV-01 command="ls" result=executed
+2026-11-27 09:12:52 SYS_LOGIN user=backup src_ip=192.168.56.15 host=SRV-01 event=interactive_login
+2026-11-27 09:13:10 SYS_FILE_ACCESS user=backup host=SRV-01 file=/backup action=read result=success
+2026-11-27 09:16:05 SYS_LOGOUT user=backup host=SRV-01 event=logout
+2026-11-27 09:18:45 SYS_LOGIN user=employee02 src_ip=192.168.56.25 host=SRV-01 event=interactive_login
+2026-11-27 09:19:15 SYS_COMMAND user=employee02 host=SRV-01 command="pwd" result=executed

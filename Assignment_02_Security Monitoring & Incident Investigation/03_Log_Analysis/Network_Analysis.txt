@@ -1,0 +1,54 @@
+NETWORK LOG ANALYSIS
+====================
+
+Log File: Network_Logs.log
+Total Network Events: 10
+
+1. Network Connection Summary
+-----------------------------
+SSH (Port 22): 5 connections
+HTTPS (Port 443): 3 connections
+SMB (Port 445): 2 connections
+
+2. Suspicious External Communication
+-------------------------------------
+Source IP: 192.168.56.10
+Destination IP: 198.51.100.77
+Destination Port: 443
+Protocol: TCP
+Observed Connections: 3
+Assessment: Unusual outbound HTTPS communication.
+
+3. Suspicious Inbound Connection
+--------------------------------
+Source IP: 203.0.113.50
+Destination IP: 192.168.56.10
+Destination Port: 22
+Protocol: TCP
+Status: ESTABLISHED
+Time: 09:02:50
+
+4. Internal SMB Connections
+---------------------------
+09:03:12 - 192.168.56.10 to 192.168.56.20
+09:19:30 - 192.168.56.10 to 192.168.56.15
+
+These connections may indicate internal file-sharing activity
+or possible lateral movement. Data transfer is not confirmed.
+
+5. Key Findings
+---------------
+- The suspicious external IP established an SSH connection to the incident host.
+- The incident host communicated with an unusual external HTTPS destination.
+- Two SMB connections from the incident host to internal systems were observed.
+- Additional internal SSH connections were recorded.
+
+6. Assessment
+-------------
+The network logs indicate suspicious inbound SSH activity,
+repeated outbound HTTPS communication and internal SMB activity.
+Possible command-and-control communication or lateral movement
+requires further investigation and cannot be confirmed from
+connection metadata alone.
+
+Note: This is a simulated educational investigation.

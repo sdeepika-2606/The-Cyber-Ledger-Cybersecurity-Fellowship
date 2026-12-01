@@ -1,0 +1,31 @@
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:00:12 AUTH_FAIL user=admin src_ip=203.0.113.50 service=SSH reason=invalid_password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:00:18 AUTH_FAIL user=admin src_ip=203.0.113.50 service=SSH reason=invalid_password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:00:25 AUTH_FAIL user=admin src_ip=203.0.113.50 service=SSH reason=invalid_password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:00:31 AUTH_FAIL user=root src_ip=203.0.113.50 service=SSH reason=invalid_password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:00:38 AUTH_FAIL user=backup src_ip=203.0.113.50 service=SSH reason=invalid_password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:01:02 AUTH_FAIL user=admin src_ip=203.0.113.50 service=SSH reason=invalid_password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:01:15 AUTH_FAIL user=finance src_ip=203.0.113.50 service=SSH reason=invalid_password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:02:44 AUTH_SUCCESS user=admin src_ip=203.0.113.50 service=SSH method=password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:04:10 AUTH_SUCCESS user=admin src_ip=203.0.113.50 service=SSH method=password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:10:03 AUTH_FAIL user=backup src_ip=203.0.113.50 service=SSH reason=invalid_password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:15:20 AUTH_FAIL user=admin src_ip=198.51.100.23 service=SSH reason=invalid_password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:20:05 AUTH_FAIL user=root src_ip=203.0.113.50 service=SSH reason=invalid_password
+02_Log_Collection/Authentication_Logs.log:2026-11-27 09:22:14 AUTH_SUCCESS user=admin src_ip=192.168.56.10 service=SSH method=password
+02_Log_Collection/Network_Logs.log:2026-11-27 09:02:50 NET_CONN src_ip=203.0.113.50 dst_ip=192.168.56.10 dst_port=22 protocol=TCP status=ESTABLISHED
+02_Log_Collection/Network_Logs.log:2026-11-27 09:04:25 NET_CONN src_ip=192.168.56.10 dst_ip=198.51.100.77 dst_port=443 protocol=TCP status=ESTABLISHED
+02_Log_Collection/Network_Logs.log:2026-11-27 09:05:01 NET_CONN src_ip=192.168.56.10 dst_ip=198.51.100.77 dst_port=443 protocol=TCP status=ESTABLISHED
+02_Log_Collection/Network_Logs.log:2026-11-27 09:14:10 NET_CONN src_ip=192.168.56.10 dst_ip=198.51.100.77 dst_port=443 protocol=TCP status=ESTABLISHED
+02_Log_Collection/Network_Logs.log:2026-11-27 09:23:00 NET_CONN src_ip=192.168.56.10 dst_ip=203.0.113.50 dst_port=22 protocol=TCP status=CLOSED
+02_Log_Collection/Security_Alerts.log:2026-11-27 09:01:05 ALERT type=multiple_failed_logins src_ip=203.0.113.50 count=6 severity=HIGH
+02_Log_Collection/Security_Alerts.log:2026-11-27 09:02:50 ALERT type=suspicious_successful_login user=admin src_ip=203.0.113.50 severity=CRITICAL
+02_Log_Collection/Security_Alerts.log:2026-11-27 09:04:20 ALERT type=privileged_access user=admin host=SRV-01 severity=HIGH
+02_Log_Collection/Security_Alerts.log:2026-11-27 09:04:40 ALERT type=sensitive_file_access user=admin file=/etc/shadow severity=CRITICAL
+02_Log_Collection/Security_Alerts.log:2026-11-27 09:05:30 ALERT type=unusual_outbound_connection host=SRV-01 dst_ip=198.51.100.77 dst_port=443 severity=MEDIUM
+02_Log_Collection/Security_Alerts.log:2026-11-27 09:10:10 ALERT type=repeated_authentication_failures user=backup src_ip=203.0.113.50 severity=MEDIUM
+02_Log_Collection/System_Logs.log:2026-11-27 09:02:46 SYS_LOGIN user=admin src_ip=203.0.113.50 host=SRV-01 event=interactive_login
+02_Log_Collection/System_Logs.log:2026-11-27 09:03:40 SYS_COMMAND user=admin host=SRV-01 command="whoami" result=executed
+02_Log_Collection/System_Logs.log:2026-11-27 09:03:55 SYS_COMMAND user=admin host=SRV-01 command="id" result=executed
+02_Log_Collection/System_Logs.log:2026-11-27 09:04:15 SYS_PRIVILEGE user=admin host=SRV-01 action=sudo_attempt result=success
+02_Log_Collection/System_Logs.log:2026-11-27 09:04:32 SYS_FILE_ACCESS user=admin host=SRV-01 file=/etc/shadow action=read result=success
+02_Log_Collection/System_Logs.log:2026-11-27 09:05:12 SYS_PROCESS user=admin host=SRV-01 process=unknown_process result=started
+02_Log_Collection/System_Logs.log:2026-11-27 09:06:30 SYS_LOGOUT user=admin host=SRV-01 event=logout

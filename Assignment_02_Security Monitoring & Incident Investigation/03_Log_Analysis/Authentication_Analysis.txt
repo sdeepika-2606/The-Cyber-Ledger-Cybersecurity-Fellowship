@@ -1,0 +1,46 @@
+AUTHENTICATION LOG ANALYSIS
+===========================
+
+Log File: Authentication_Logs.log
+Total Authentication Events: 18
+
+1. Authentication Summary
+-------------------------
+Successful Logins: 6
+Failed Logins: 12
+
+2. Failed Login Distribution
+----------------------------
+admin: 5 failures
+finance: 3 failures
+root: 2 failures
+backup: 2 failures
+
+3. Suspicious Source IP Analysis
+--------------------------------
+203.0.113.50: 9 failed attempts and 2 successful logins
+198.51.100.23: 3 failed attempts
+
+4. Successful Login Analysis
+----------------------------
+admin: 3 successful logins
+backup: 1 successful login
+employee01: 1 successful login
+employee02: 1 successful login
+
+5. Key Findings
+---------------
+- Multiple failed SSH authentication attempts originated from 203.0.113.50.
+- The same IP successfully authenticated as admin twice.
+- The initial failed attempts targeted multiple accounts.
+- The admin account was the most frequently targeted account.
+- The activity indicates possible brute-force or password-guessing behavior followed by successful authentication.
+
+6. Assessment
+-------------
+The authentication logs provide strong evidence of suspicious
+authentication activity and possible admin account compromise.
+Further correlation with system, network and security alert logs
+is required to assess the incident impact.
+
+Note: This is a simulated educational investigation.

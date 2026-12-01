@@ -1,0 +1,39 @@
+ATTACK CHAIN RECONSTRUCTION
+==========================
+
+1. Initial Access – 09:00 to 09:02
+   Multiple failed SSH login attempts from 203.0.113.50 targeting admin,
+   root, backup, and finance accounts. Successful admin authentication
+   followed at 09:02:44.
+
+2. Account Access – 09:02
+   An interactive admin login was recorded on SRV-01 from the suspicious
+   source IP.
+
+3. Discovery – 09:03
+   The admin account executed whoami and id commands to identify account
+   and privilege information.
+
+4. Privilege Escalation – 09:04
+   A successful sudo attempt was recorded for the admin account.
+
+5. Credential Access – 09:04
+   The admin account successfully read /etc/shadow, potentially exposing
+   password hashes.
+
+6. Suspicious Execution – 09:05
+   An unidentified process named unknown_process was started.
+
+7. Possible Command and Control / Data Transfer – 09:04 to 09:14
+   SRV-01 established three outbound HTTPS connections to
+   198.51.100.77. The traffic content and purpose are unknown.
+
+8. Session Termination – 09:06
+   The suspicious admin session logged out.
+
+CONCLUSION
+==========
+The event sequence is consistent with a possible credential-based
+compromise followed by privileged activity and suspicious outbound
+communication. The available simulated logs do not independently confirm
+data exfiltration or the identity of the unknown process.

@@ -1,0 +1,57 @@
+ASSIGNMENT 02: SECURITY MONITORING & INCIDENT INVESTIGATION
+
+Incident Name:
+Suspicious Authentication and Potential Account Compromise
+
+Organization:
+ExampleCorp (Simulated Enterprise)
+
+Incident Type:
+Authentication Attack / Potential Account Compromise
+
+Investigation Status:
+Investigation Pending
+
+Incident Description:
+The simulated enterprise security environment has reported multiple
+failed authentication attempts against user accounts. The activity
+appears to originate from a suspicious external IP address.
+
+A subsequent successful authentication event and unusual post-login
+activity have also been reported for investigation.
+
+The investigation will determine whether the activity indicates
+brute-force attempts, password spraying, potential account compromise,
+or other suspicious behaviour.
+
+Investigation Objectives:
+1. Analyse authentication logs.
+2. Identify suspicious IP addresses and accounts.
+3. Detect repeated failed authentication attempts.
+4. Investigate successful logins following failed attempts.
+5. Correlate authentication and network events.
+6. Reconstruct the incident timeline.
+7. Identify Indicators of Compromise (IOCs).
+8. Assess potential impact.
+9. Recommend containment, recovery and prevention measures.
+
+Investigation Scope:
+- Authentication events
+- System events
+- Network activity
+- User account activity
+- Security alerts
+- Incident timeline reconstruction
+
+Methodology:
+The investigation will use simulated security logs and defensive
+analysis techniques within an isolated cybersecurity lab.
+
+All findings will be classified as:
+- Confirmed: Directly supported by available evidence.
+- Suspected: Evidence suggests the activity but does not prove it.
+- Inconclusive: Available evidence is insufficient.
+
+Disclaimer:
+This incident is simulated for educational purposes.
+No real organization, user account or external system is involved.

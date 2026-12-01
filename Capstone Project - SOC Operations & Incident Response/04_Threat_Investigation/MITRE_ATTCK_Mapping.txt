@@ -1,0 +1,29 @@
+MITRE ATT&CK TECHNIQUE MAPPING
+==============================
+
+1. T1110 – Brute Force
+   Evidence: Repeated failed SSH authentication attempts.
+
+2. T1078 – Valid Accounts
+   Evidence: Successful admin login following authentication failures.
+
+3. T1033 – System Owner/User Discovery
+   Evidence: Execution of whoami command.
+
+4. T1069 – Permission Groups Discovery
+   Evidence: Execution of id command to identify account privileges and groups.
+
+5. T1548 – Abuse Elevation Control Mechanism
+   Evidence: Successful sudo attempt.
+
+6. T1552.004 – Unsecured Credentials: Private Keys
+   Note: Not confirmed. The observed /etc/shadow access indicates
+   credential exposure, but this specific technique is not established.
+
+7. T1059.004 – Unix Shell
+   Evidence: Execution of shell commands during the suspicious session.
+
+LIMITATIONS
+===========
+Technique mapping is based on simulated log evidence. Some mappings are
+behavioral hypotheses and require additional forensic validation.

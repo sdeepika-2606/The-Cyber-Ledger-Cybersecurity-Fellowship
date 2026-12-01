@@ -1,0 +1,6 @@
+2026-11-27 09:01:05 ALERT type=multiple_failed_logins src_ip=203.0.113.50 count=6 severity=HIGH
+2026-11-27 09:02:50 ALERT type=suspicious_successful_login user=admin src_ip=203.0.113.50 severity=CRITICAL
+2026-11-27 09:04:20 ALERT type=privileged_access user=admin host=SRV-01 severity=HIGH
+2026-11-27 09:04:40 ALERT type=sensitive_file_access user=admin file=/etc/shadow severity=CRITICAL
+2026-11-27 09:05:30 ALERT type=unusual_outbound_connection host=SRV-01 dst_ip=198.51.100.77 dst_port=443 severity=MEDIUM
+2026-11-27 09:10:10 ALERT type=repeated_authentication_failures user=backup src_ip=203.0.113.50 severity=MEDIUM

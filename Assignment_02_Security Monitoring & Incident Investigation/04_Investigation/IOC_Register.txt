@@ -1,0 +1,66 @@
+INDICATORS OF COMPROMISE (IOC) REGISTER
+=======================================
+
+1. Suspicious External Source IP
+--------------------------------
+IP Address: 203.0.113.50
+Observed Activity:
+- 9 failed SSH authentication attempts.
+- 2 successful admin authentications.
+Assessment: Primary suspicious authentication source.
+
+2. Suspicious Outbound Destination
+----------------------------------
+IP Address: 198.51.100.77
+Port: 443
+Protocol: TCP/HTTPS
+Observed Activity:
+- 3 outbound connections from 192.168.56.10.
+Assessment: Unusual outbound communication; purpose unknown.
+
+3. Additional Authentication Source
+-----------------------------------
+IP Address: 198.51.100.23
+Observed Activity:
+- 3 failed SSH authentication attempts.
+Assessment: Secondary suspicious authentication source.
+
+4. Affected Host
+----------------
+Hostname: SRV-01
+IP Address: 192.168.56.10
+Observed Activity:
+- Suspicious admin login.
+- Privileged access.
+- /etc/shadow file access.
+- Unknown process execution.
+- Outbound HTTPS and internal SMB connections.
+Assessment: Primary host requiring investigation.
+
+5. Suspicious Account
+---------------------
+Username: admin
+Observed Activity:
+- 5 failed authentication attempts.
+- 3 successful authentications.
+- Privileged access and sensitive file access.
+Assessment: Possible compromised account.
+
+6. Relevant Network Ports
+-------------------------
+22  - SSH authentication and remote access.
+443 - Outbound HTTPS communication.
+445 - Internal SMB communication.
+
+7. IOC Limitations
+------------------
+The IP addresses 203.0.113.50, 198.51.100.77 and
+198.51.100.23 belong to documentation-only IPv4 ranges.
+They are synthetic indicators used for this educational
+simulation and must not be treated as verified real-world
+malicious IP addresses.
+
+The available logs do not provide file hashes, malware
+signatures or packet contents.
+
+Note: This is a simulated educational investigation.

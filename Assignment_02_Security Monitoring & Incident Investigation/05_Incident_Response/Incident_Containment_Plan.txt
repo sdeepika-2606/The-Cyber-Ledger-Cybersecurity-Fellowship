@@ -1,0 +1,56 @@
+INCIDENT CONTAINMENT PLAN
+=========================
+
+Affected Host: SRV-01
+IP Address: 192.168.56.10
+Incident Date: 27 November 2026
+
+1. Objective
+------------
+Limit the potential impact of the suspected admin account
+compromise while preserving evidence for investigation.
+
+2. Immediate Actions
+-------------------
+- Isolate SRV-01 from external and internal networks.
+- Restrict suspicious SSH access.
+- Review active sessions and privileged accounts.
+- Preserve available logs and system evidence.
+- Record all containment actions and timestamps.
+
+3. Account Containment
+---------------------
+- Reset the admin account credentials.
+- Review and revoke unauthorized SSH keys.
+- Review sudo permissions.
+- Rotate other credentials if exposure is suspected.
+
+4. Network Containment
+---------------------
+- Review outbound communication to 198.51.100.77.
+- Investigate SMB connections to internal hosts.
+- Apply appropriate network restrictions after validating
+  the indicators and preserving relevant evidence.
+
+5. Evidence Handling
+--------------------
+- Preserve original log files.
+- Create forensic copies before system remediation.
+- Record evidence collection details.
+- Maintain chain-of-custody documentation.
+
+6. Recovery Conditions
+----------------------
+- Confirm the unknown process has been investigated.
+- Verify account and system integrity.
+- Remove confirmed unauthorized persistence.
+- Restore services from trusted backups if required.
+- Monitor the host after recovery.
+
+7. Expected Outcome
+------------------
+Contain the suspected compromise, protect other systems,
+preserve investigation evidence and prepare SRV-01 for
+secure recovery.
+
+Note: This is a simulated educational investigation.

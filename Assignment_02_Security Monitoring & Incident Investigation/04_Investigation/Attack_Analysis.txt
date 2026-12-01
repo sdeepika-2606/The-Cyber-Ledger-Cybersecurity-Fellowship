@@ -1,0 +1,88 @@
+ATTACK ANALYSIS
+===============
+
+1. Initial Access
+-----------------
+Observed Activity:
+Multiple failed SSH login attempts from 203.0.113.50,
+followed by successful admin authentication.
+
+Possible Technique:
+Brute-force or password-guessing attack.
+
+Assessment:
+Suspicious authentication activity is confirmed in the
+simulated logs. The exact attack method is not proven.
+
+2. Privilege Escalation
+-----------------------
+Observed Activity:
+A successful sudo attempt was recorded under the admin account.
+
+Possible Technique:
+Abuse of privileged account access.
+
+Assessment:
+Privileged activity is recorded. The exact privilege level
+and method require further verification.
+
+3. Sensitive Information Access
+--------------------------------
+Observed Activity:
+The admin account successfully read /etc/shadow.
+
+Potential Impact:
+Exposure of password hashes and authentication information.
+
+Assessment:
+Sensitive file access is confirmed in the simulated logs.
+Actual data extraction is not established.
+
+4. Suspicious Process Execution
+--------------------------------
+Observed Activity:
+An unknown process was started under the admin account.
+
+Potential Impact:
+Possible unauthorized execution or persistence.
+
+Assessment:
+The process is suspicious, but its identity and behavior
+cannot be determined from the available logs.
+
+5. Possible Command-and-Control Communication
+----------------------------------------------
+Observed Activity:
+Three outbound HTTPS connections to 198.51.100.77.
+
+Potential Impact:
+Possible communication with an external system.
+
+Assessment:
+Unusual outbound communication is recorded. Command-and-
+control activity and data exfiltration are not confirmed.
+
+6. Possible Lateral Movement
+-----------------------------
+Observed Activity:
+SMB connections from 192.168.56.10 to internal systems
+192.168.56.20 and 192.168.56.15.
+
+Potential Impact:
+Possible access to other internal systems or shared resources.
+
+Assessment:
+Internal SMB connections are confirmed. Lateral compromise
+is not established.
+
+7. Overall Attack Assessment
+----------------------------
+The simulated evidence suggests a possible SSH password-
+guessing attack followed by successful admin access,
+privileged activity, sensitive file access and unusual
+network communication.
+
+The incident is classified as a suspected admin account
+compromise requiring further investigation.
+
+Note: This is a simulated educational investigation.

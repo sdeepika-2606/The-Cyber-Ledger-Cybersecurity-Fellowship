@@ -1,0 +1,50 @@
+SYSTEM LOG ANALYSIS
+==================
+
+Log File: System_Logs.log
+Total System Events: 14
+
+1. Admin Activity
+-----------------
+09:02:46 - Admin interactive login from 203.0.113.50.
+09:03:40 - Executed whoami command.
+09:03:55 - Executed id command.
+09:04:15 - Successful sudo attempt recorded.
+09:04:32 - Successfully read /etc/shadow.
+09:05:12 - Unknown process started.
+09:06:30 - Admin logout recorded.
+
+2. Other User Activity
+----------------------
+employee01:
+- Logged in from 192.168.56.20.
+- Executed ls command.
+
+backup:
+- Logged in from 192.168.56.15.
+- Read /backup directory.
+- Logged out.
+
+employee02:
+- Logged in from 192.168.56.25.
+- Executed pwd command.
+
+3. Key Findings
+---------------
+- Admin activity followed suspicious external authentication.
+- Privileged access was recorded.
+- Sensitive authentication-related file access occurred.
+- An unknown process was started under the admin account.
+- Other internal user activities were also recorded.
+
+4. Assessment
+-------------
+The system logs show suspicious post-authentication activity
+associated with the admin account. The successful sudo attempt,
+sensitive file access and unknown process require further
+investigation.
+
+The available logs do not identify the unknown process or
+establish whether data was extracted.
+
+Note: This is a simulated educational investigation.

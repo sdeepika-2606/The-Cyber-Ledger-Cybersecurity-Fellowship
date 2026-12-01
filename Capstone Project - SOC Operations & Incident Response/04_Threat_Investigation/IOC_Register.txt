@@ -1,0 +1,34 @@
+SECURITY INCIDENT – IOC REGISTER
+================================
+
+1. Suspicious Source IP: 203.0.113.50
+   Evidence: Repeated SSH authentication failures followed by successful admin logins.
+   Assessment: Suspected credential attack.
+   Severity: HIGH
+
+2. Secondary Source IP: 198.51.100.23
+   Evidence: Failed SSH authentication attempts against finance and admin accounts.
+   Assessment: Suspicious authentication activity.
+   Severity: MEDIUM
+
+3. Suspicious Destination IP: 198.51.100.77
+   Evidence: Three outbound HTTPS connections from SRV-01.
+   Assessment: Unusual outbound communication; destination purpose unverified.
+   Severity: MEDIUM
+
+4. Sensitive File: /etc/shadow
+   Evidence: Successful read by admin account on SRV-01.
+   Assessment: Potential exposure of password hashes.
+   Severity: CRITICAL
+
+5. Unknown Process: unknown_process
+   Evidence: Process started under admin account on SRV-01.
+   Assessment: Unidentified process requiring forensic analysis.
+   Severity: HIGH
+
+OVERALL ASSESSMENT
+==================
+The correlated simulated logs indicate a suspected compromise involving
+credential attacks, privileged access, sensitive file access, and unusual
+outbound communication. These indicators require further validation.
+All IP addresses and events are part of the simulated investigation dataset.

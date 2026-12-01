@@ -1,0 +1,58 @@
+INCIDENT RESPONSE RECOMMENDATIONS
+=================================
+
+1. Immediate Containment
+------------------------
+- Isolate the affected host SRV-01 from the network.
+- Restrict suspicious remote SSH access.
+- Preserve the current system state before making changes.
+- Review active user sessions and terminate unauthorized
+  sessions after evidence preservation.
+
+2. Account Security
+------------------
+- Reset the admin account password.
+- Rotate potentially exposed credentials.
+- Review SSH authorized_keys files.
+- Review sudo permissions and privileged accounts.
+- Enable multi-factor authentication where supported.
+
+3. Host Investigation
+---------------------
+- Identify the unknown process and determine its origin.
+- Review process execution history and system services.
+- Investigate access to /etc/shadow.
+- Check scheduled tasks, cron jobs and startup entries.
+- Search for suspicious files and persistence mechanisms.
+
+4. Network Investigation
+------------------------
+- Review outbound connections to 198.51.100.77.
+- Investigate internal SMB connections to 192.168.56.20
+  and 192.168.56.15.
+- Review firewall, DNS and network monitoring records.
+- Validate external indicators before blocking them.
+
+5. Evidence Preservation
+------------------------
+- Preserve authentication, system, network and alert logs.
+- Record timestamps and investigation actions.
+- Create forensic copies of relevant evidence.
+- Maintain an evidence chain-of-custody record.
+
+6. Recovery and Prevention
+--------------------------
+- Restore from trusted backups if compromise is confirmed.
+- Apply security patches and harden SSH configuration.
+- Disable password-based SSH authentication where feasible.
+- Implement account lockout or rate-limiting controls.
+- Monitor privileged activity and unusual network traffic.
+- Conduct regular security audits.
+
+7. Final Recommendation
+-----------------------
+Treat this incident as a suspected admin account compromise.
+Prioritize evidence preservation, containment, credential
+security and further forensic investigation.
+
+Note: This is a simulated educational investigation.

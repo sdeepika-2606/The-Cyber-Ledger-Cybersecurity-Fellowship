@@ -1,0 +1,43 @@
+INCIDENT TIMELINE
+=================
+
+Incident Date: 27 November 2026
+Affected Host: SRV-01
+Incident Host IP: 192.168.56.10
+
+09:00:12 - Initial SSH authentication failure from 203.0.113.50.
+09:01:05 - Security alert generated for multiple failed logins.
+09:02:44 - Successful SSH authentication as admin from 203.0.113.50.
+09:02:46 - Admin interactive login recorded on SRV-01.
+09:02:50 - Critical suspicious-login alert generated.
+09:03:40 - Admin executed whoami command.
+09:03:55 - Admin executed id command.
+09:04:15 - Successful sudo attempt recorded.
+09:04:20 - High-severity privileged-access alert generated.
+09:04:32 - Admin successfully accessed /etc/shadow.
+09:04:40 - Critical sensitive-file-access alert generated.
+09:04:25–09:05:01 - Outbound HTTPS connections to 198.51.100.77.
+09:05:12 - Unknown process started under admin account.
+09:05:30 - Medium-severity unusual outbound connection alert generated.
+09:06:30 - Admin logout recorded.
+09:07:40 - employee01 interactive login recorded.
+09:12:52 - Backup account login recorded.
+09:13:10 - Backup directory accessed.
+09:14:10 - Another outbound HTTPS connection to 198.51.100.77.
+09:19:30 - SMB connection from incident host to 192.168.56.15.
+09:22:14 - Admin authentication from internal IP 192.168.56.10.
+09:23:00 - SSH connection to suspicious external IP closed.
+
+TIMELINE ASSESSMENT
+===================
+
+The sequence indicates possible SSH brute-force activity followed
+by successful admin authentication, privileged activity, sensitive
+file access, unknown process execution and unusual outbound
+communication.
+
+Internal SMB connections may indicate possible lateral movement.
+However, the available simulated logs do not independently confirm
+data exfiltration, malware execution or lateral compromise.
+
+Note: This is a simulated educational investigation.

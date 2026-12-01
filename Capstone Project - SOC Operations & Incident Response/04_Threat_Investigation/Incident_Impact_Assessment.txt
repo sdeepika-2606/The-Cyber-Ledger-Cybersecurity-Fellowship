@@ -1,0 +1,42 @@
+INCIDENT IMPACT ASSESSMENT
+==========================
+
+AFFECTED ASSET
+--------------
+Host: SRV-01
+Account: admin
+Incident Date: 27 November 2026
+
+1. CONFIDENTIALITY IMPACT
+   Successful access to /etc/shadow indicates potential exposure of
+   password hashes. Actual extraction or misuse has not been confirmed.
+
+2. INTEGRITY IMPACT
+   Execution of an unidentified process raises concerns about possible
+   unauthorized system changes. No confirmed modification evidence
+   is available in the supplied logs.
+
+3. AVAILABILITY IMPACT
+   No service outage or disruption is directly recorded in the logs.
+   Availability impact is therefore undetermined.
+
+4. NETWORK IMPACT
+   Three outbound HTTPS connections to 198.51.100.77 were observed.
+   Their purpose and transferred data are unknown.
+
+5. BUSINESS IMPACT
+   Potential risks include credential compromise, unauthorized
+   administrative access, and exposure of sensitive information.
+   Actual business disruption or data loss is not established.
+
+OVERALL IMPACT
+--------------
+Potential impact: HIGH
+Evidence confidence: HIGH for suspicious activity; limited for actual
+data compromise or operational damage.
+
+ASSESSMENT LIMITATION
+---------------------
+This assessment is based entirely on simulated log evidence.
+The impact must be reassessed if additional forensic evidence becomes
+available.

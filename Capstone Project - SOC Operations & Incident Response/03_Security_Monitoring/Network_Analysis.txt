@@ -1,0 +1,6 @@
+2026-11-27 09:03:12 NET_CONN src_ip=192.168.56.10 dst_ip=192.168.56.20 dst_port=445 protocol=TCP status=ESTABLISHED
+2026-11-27 09:04:25 NET_CONN src_ip=192.168.56.10 dst_ip=198.51.100.77 dst_port=443 protocol=TCP status=ESTABLISHED
+2026-11-27 09:05:01 NET_CONN src_ip=192.168.56.10 dst_ip=198.51.100.77 dst_port=443 protocol=TCP status=ESTABLISHED
+2026-11-27 09:14:10 NET_CONN src_ip=192.168.56.10 dst_ip=198.51.100.77 dst_port=443 protocol=TCP status=ESTABLISHED
+2026-11-27 09:19:30 NET_CONN src_ip=192.168.56.10 dst_ip=192.168.56.15 dst_port=445 protocol=TCP status=ESTABLISHED
+2026-11-27 09:23:00 NET_CONN src_ip=192.168.56.10 dst_ip=203.0.113.50 dst_port=22 protocol=TCP status=CLOSED
