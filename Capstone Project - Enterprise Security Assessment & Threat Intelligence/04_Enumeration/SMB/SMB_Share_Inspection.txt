@@ -1,0 +1,27 @@
+SMB SHARE INSPECTION REPORT
+
+Target: 192.168.56.101
+Share: tmp
+Access Method: smbclient
+Authentication: Anonymous (-N)
+
+RESULT:
+Anonymous login successful.
+
+DIRECTORY CONTENTS:
+.ICE-unix
+.X11-unix
+.X0-lock
+4605.jsvc_up
+
+SECURITY OBSERVATION:
+The tmp SMB share permits anonymous directory
+listing. Temporary system-related files and
+directories are visible to unauthenticated users.
+
+No files were downloaded, modified or deleted.
+
+Conclusion:
+Anonymous SMB share access is confirmed.
+Further permission and exposure analysis may
+be required.

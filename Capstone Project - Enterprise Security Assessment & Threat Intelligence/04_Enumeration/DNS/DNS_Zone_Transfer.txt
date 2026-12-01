@@ -1,0 +1,5 @@
+
+; <<>> DiG 9.20.23-1-Debian <<>> @192.168.56.101 metasploitable.localdomain AXFR
+; (1 server found)
+;; global options: +cmd
+; Transfer failed.

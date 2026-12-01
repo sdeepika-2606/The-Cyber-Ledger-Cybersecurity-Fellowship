@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Sat Nov 28 11:02:16 2026 as: /usr/lib/nmap/nmap -sV -p 8009 -oN 04_Enumeration/Other_Services/AJP13_Enumeration.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0013s latency).
+
+PORT     STATE SERVICE VERSION
+8009/tcp open  ajp13   Apache Jserv (Protocol v1.3)
+MAC Address: 08:00:27:EB:0E:ED (Oracle VirtualBox virtual NIC)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Nov 28 11:02:30 2026 -- 1 IP address (1 host up) scanned in 13.89 seconds

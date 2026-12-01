@@ -1,0 +1,70 @@
+THREAT INTELLIGENCE REPORT
+
+Target: 192.168.56.101
+Hostname: metasploitable.localdomain
+Assessment Date: 28 November 2026
+
+1. UNAUTHORISED FTP ACCESS
+Related Service: vsftpd 2.3.4
+Port: 21
+Threat: Unauthorised users may access exposed FTP
+resources through anonymous login.
+Potential Impact: Information disclosure.
+
+2. LEGACY ENCRYPTION
+Related Service: SMTP
+Port: 25
+Threat: SSLv2 support may expose communications
+to weaknesses associated with obsolete encryption.
+Potential Impact: Data confidentiality compromise.
+
+3. SMB SECURITY WEAKNESS
+Related Service: Samba 3.0.20
+Ports: 139, 445
+Threat: Legacy Samba software and disabled SMB
+message signing may increase exposure to attacks.
+Potential Impact: Unauthorised access or
+communication manipulation.
+
+4. REMOTE ACCESS EXPOSURE
+Related Services: Telnet, rsh, rexec
+Ports: 23, 512, 513, 514
+Threat: Legacy remote access protocols may expose
+credentials or permit unauthorised access.
+Potential Impact: Account compromise.
+
+5. EXPOSED BINDSHELL
+Related Service: Metasploitable root shell
+Port: 1524
+Threat: An exposed root-shell service could allow
+unauthorised privileged access.
+Potential Impact: Complete system compromise.
+
+6. DATABASE EXPOSURE
+Related Services: MySQL and PostgreSQL
+Ports: 3306, 5432
+Threat: Exposed database services may be targeted
+for unauthorised access or data disclosure.
+Potential Impact: Data confidentiality and integrity loss.
+
+7. LEGACY APPLICATION SERVICES
+Related Services: Apache, Tomcat, UnrealIRCd
+Ports: 80, 8180, 6667
+Threat: Outdated software may contain known
+security weaknesses.
+Potential Impact: Service compromise or
+remote code execution, depending on configuration.
+
+8. OVERALL THREAT ASSESSMENT
+The target presents a broad attack surface due to
+multiple exposed services, legacy software,
+anonymous access and insecure configurations.
+
+Further controlled validation and risk prioritisation
+will be performed during the vulnerability assessment.
+
+Note: Threat scenarios are potential risks and are
+not proof of successful exploitation.
+
+Source: Nmap reconnaissance and public vulnerability
+intelligence research.

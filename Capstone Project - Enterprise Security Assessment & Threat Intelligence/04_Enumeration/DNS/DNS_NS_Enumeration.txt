@@ -1,0 +1,18 @@
+
+; <<>> DiG 9.20.23-1-Debian <<>> @192.168.56.101 metasploitable.localdomain NS
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 2866
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; QUESTION SECTION:
+;metasploitable.localdomain.	IN	NS
+
+;; Query time: 44 msec
+;; SERVER: 192.168.56.101#53(192.168.56.101) (UDP)
+;; WHEN: Sat Nov 28 10:22:57 EST 2026
+;; MSG SIZE  rcvd: 55
+

@@ -1,0 +1,323 @@
+ENTERPRISE SECURITY ASSESSMENT
+& THREAT INTELLIGENCE
+
+FINAL ASSESSMENT REPORT
+
+Target: Metasploitable 2
+Target IP: 192.168.56.101
+Assessment Platform: Kali Linux
+Environment: Oracle VirtualBox – Host-Only Network
+Assessment Type: Authorized Lab Assessment
+Date: November 2026
+
+
+1. EXECUTIVE SUMMARY
+
+A security assessment was conducted against the Metasploitable 2
+lab system to identify exposed services, outdated technologies,
+security misconfigurations, and potential vulnerabilities.
+
+The assessment followed a structured workflow comprising
+planning, reconnaissance, OSINT, enumeration, vulnerability
+validation, risk assessment, and remediation planning.
+
+A total of 22 findings were documented:
+
+Critical: 3
+High: 11
+Medium: 5
+Low: 3
+
+Critical findings included unrestricted NFS exports,
+DistCC exposure, and an exposed root bindshell.
+
+The assessment identified risks involving insecure remote
+access, legacy software, database exposure, weak cryptography,
+anonymous access, information disclosure, and unnecessary
+network services.
+
+Immediate remediation is recommended for critical findings.
+
+
+2. ASSESSMENT SCOPE
+
+Target:
+192.168.56.101 – Metasploitable 2
+
+Attacker/Assessment System:
+Kali Linux – 192.168.56.102
+
+Network:
+Isolated VirtualBox Host-Only Network
+
+Authorized activities:
+- Host discovery
+- TCP and UDP scanning
+- Service version identification
+- OS detection
+- OSINT research
+- FTP, SMB, DNS, NFS and web enumeration
+- Other service enumeration
+- Non-destructive vulnerability validation
+- Risk assessment
+- Remediation planning
+
+Testing was limited to the authorized lab target.
+
+
+3. METHODOLOGY
+
+Phase 1 – Assessment Planning
+Defined assessment scope, objectives, rules of engagement,
+and lab environment verification.
+
+Phase 2 – Reconnaissance
+Performed host discovery, TCP and UDP scanning,
+service fingerprinting, OS detection, and aggressive scanning.
+
+Phase 3 – OSINT and Threat Intelligence
+Reviewed technology versions and researched publicly
+documented security vulnerabilities and threats.
+
+Phase 4 – Enumeration
+Enumerated FTP, SMB, DNS, NFS, HTTP, SSH, SMTP,
+database services, remote access services, RPC, RMI,
+and other exposed services.
+
+Phase 5 – Vulnerability Assessment
+Validated security observations through non-destructive
+service and configuration checks.
+
+Phase 6 – Risk Assessment
+Evaluated findings using qualitative likelihood and impact.
+
+Phase 7 – Remediation Planning
+Prepared prioritized remediation recommendations.
+
+
+4. RECONNAISSANCE RESULTS
+
+The target was confirmed reachable at 192.168.56.101.
+
+TCP scanning identified 30 open TCP ports.
+
+UDP scanning identified open or open|filtered services
+including DNS, RPCbind, NetBIOS, NFS, DHCP, and TFTP.
+
+Service detection identified legacy technologies including:
+
+- vsFTPd 2.3.4
+- OpenSSH 4.7p1
+- Apache 2.2.8
+- PHP 5.2.4
+- Samba 3.0.20
+- MySQL 5.0.51a
+- PostgreSQL 8.3.x
+- BIND 9.4.2
+- Tomcat 5.5
+- UnrealIRCd
+- DistCC
+- Java RMI
+- Ruby DRb
+
+The operating system fingerprint suggested an older Linux
+2.6 kernel environment.
+
+
+5. ENUMERATION RESULTS
+
+FTP:
+Anonymous FTP access was confirmed. Blank-password
+anonymous login was successful. No files were identified
+in the root directory during inspection.
+
+SMB:
+Null-session access and anonymous access to the tmp share
+were confirmed. Write access was not established.
+
+DNS:
+BIND version 9.4.2 was disclosed through version.bind.
+DNS zone transfer attempts failed.
+
+NFS:
+The server advertised an unrestricted root filesystem export.
+A read-only mount was performed for directory inspection.
+The mount was removed after assessment.
+
+Web:
+Apache 2.2.8 and PHP 5.2.4 were identified.
+PHP information disclosure, WebDAV exposure, and
+directory enumeration results were documented.
+
+Other services:
+SSH legacy algorithms, Telnet, database services,
+DistCC, VNC, IRC, Tomcat, AJP13, Java RMI,
+Ruby DRb, SMTP legacy cryptography, and bindshell
+exposure were documented.
+
+
+6. VULNERABILITY FINDINGS
+
+CRITICAL
+
+F03 – NFS Unrestricted Root Filesystem Export
+F12 – DistCC Service Exposure
+F22 – Exposed Root Bindshell
+
+HIGH
+
+F07 – Legacy Apache and PHP
+F09 – Telnet Exposure
+F10 – MySQL Exposure
+F11 – PostgreSQL Exposure
+F13 – VNC Exposure
+F14 – UnrealIRCd Exposure
+F15 – Tomcat Exposure
+F16 – AJP13 Exposure
+F18 – Ruby DRb Exposure
+F20 – SMTP Legacy SSL/TLS Configuration
+F21 – Legacy FTP and Clear-Text Communication
+
+MEDIUM
+
+F02 – SMB Null Session and Anonymous Share Access
+F04 – PHP Information Disclosure
+F06 – WebDAV Enabled
+F08 – SSH Legacy Algorithms
+F17 – Java RMI Exposure
+
+LOW
+
+F01 – FTP Anonymous Access
+F05 – Missing HTTP Security Headers
+F19 – DNS Version Disclosure
+
+
+7. RISK ASSESSMENT
+
+Risk was evaluated using qualitative likelihood and impact
+scores from 1 to 5.
+
+Risk Score = Likelihood × Impact
+
+Risk Categories:
+1–4: Low
+5–9: Medium
+10–16: High
+17–25: Critical
+
+Critical findings should be addressed immediately.
+High findings require urgent remediation.
+Medium findings should be scheduled.
+Low findings should be addressed through routine
+security improvements.
+
+Detailed risk scores are available in:
+05_Vulnerability_Assessment/Risk_Assessment/
+Risk_Register.csv
+
+
+8. REMEDIATION RECOMMENDATIONS
+
+Critical:
+- Restrict NFS exports and root access.
+- Disable or restrict DistCC.
+- Disable the exposed bindshell.
+- Block unnecessary critical-risk ports.
+
+High:
+- Upgrade outdated web technologies.
+- Disable Telnet and legacy FTP.
+- Restrict database network access.
+- Secure VNC and other remote services.
+- Update IRC and Tomcat components.
+- Restrict AJP, RMI, and DRb services.
+- Modernize SMTP cryptographic configuration.
+
+Medium:
+- Restrict SMB anonymous access.
+- Review WebDAV access.
+- Disable weak SSH algorithms.
+- Remove information disclosure pages.
+
+Low:
+- Disable unnecessary anonymous FTP.
+- Configure HTTP security headers.
+- Disable DNS version disclosure.
+
+The detailed remediation plan is available in:
+05_Vulnerability_Assessment/Remediation/
+Remediation_Plan.txt
+
+
+9. LIMITATIONS
+
+The assessment was performed within an isolated
+authorized lab environment.
+
+No destructive testing or denial-of-service testing
+was conducted.
+
+Service exposure and configuration observations were
+documented based on scan and enumeration results.
+
+Service version identification alone does not establish
+the presence of a specific exploitable vulnerability.
+
+No remediation actions were performed on the target.
+
+The Evidence directory was empty at final verification.
+Terminal outputs and validation records were preserved
+as text files; screenshots were not available for inclusion.
+
+Exploitability of all findings was not established.
+
+
+10. CONCLUSION
+
+The assessment identified 22 security findings across
+network services, remote access, file sharing,
+web technologies, databases, and cryptographic settings.
+
+The target demonstrates a high-risk security posture
+due to multiple legacy services and unsafe exposures.
+
+The assessment successfully completed the security
+assessment workflow, including reconnaissance,
+enumeration, OSINT research, non-destructive validation,
+risk assessment, and remediation planning.
+
+Immediate remediation is recommended for critical findings,
+followed by prioritized remediation and verification.
+
+This project demonstrates practical cybersecurity skills
+in network security assessment, service enumeration,
+threat intelligence, vulnerability analysis, risk evaluation,
+and professional security documentation.
+
+
+11. PROJECT DOCUMENTATION
+
+Assessment Planning:
+01_Assessment_Planning/
+
+Reconnaissance:
+02_Reconnaissance/
+
+OSINT and Threat Intelligence:
+03_OSINT_Intelligence/
+
+Enumeration:
+04_Enumeration/
+
+Vulnerability Assessment:
+05_Vulnerability_Assessment/
+
+Evidence:
+06_Evidence/
+
+Final Report:
+07_Final_Report/
+
+
+END OF REPORT

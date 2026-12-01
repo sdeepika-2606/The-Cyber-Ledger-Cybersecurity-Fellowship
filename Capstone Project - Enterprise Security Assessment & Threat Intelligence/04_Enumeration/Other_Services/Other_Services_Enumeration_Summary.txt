@@ -1,0 +1,101 @@
+PHASE 04 - OTHER SERVICES ENUMERATION SUMMARY
+Target: 192.168.56.101
+Environment: Authorized Metasploitable 2 lab
+
+1. SSH - Port 22
+   SSH service exposed.
+   DSA 1024-bit and RSA 2048-bit host keys identified.
+   Legacy cryptographic algorithms, including CBC ciphers and SHA-1-based algorithms, were advertised.
+
+2. SMTP - Port 25
+   SMTP commands identified: PIPELINING, SIZE, VRFY, ETRN, STARTTLS,
+   ENHANCEDSTATUSCODES, 8BITMIME and DSN.
+   Open relay was not confirmed.
+
+3. MySQL - Port 3306
+   Version: 5.0.51a-3ubuntu5
+   Legacy database service exposed.
+
+4. PostgreSQL - Port 5432
+   Version: 8.3.0 - 8.3.7
+   Legacy database service exposed.
+
+5. Telnet - Port 23
+   Open.
+   Telnet protocol negotiation banner received.
+   Telnet provides no inherent encryption.
+
+6. RPC Services
+   Portmapper: 111 TCP/UDP
+   NFS: 2049 TCP/UDP (versions 2, 3 and 4)
+   Status service: TCP 59308 / UDP 60995
+   Nlockmgr: TCP 38266 / UDP 51836
+   Mountd: TCP 35087 / UDP 60938
+
+7. DistCC - Port 3632
+   Version: distccd v1
+   GNU Compiler: 4.2.4 (Ubuntu 4.2.4-1ubuntu4)
+
+8. VNC - Port 5900
+   Protocol version: 3.3
+   Security type: VNC Authentication
+
+9. IRC - Ports 6667 and 6697
+   Service: UnrealIRCd
+   Hostname: irc.Metasploitable.LAN
+   Exact release version was not identified.
+
+10. Apache Tomcat - Port 8180
+    Service: Apache Tomcat/Coyote JSP Engine 1.1
+    Exact Tomcat release was not identified.
+
+11. AJP13 - Port 8009
+    Apache JServ Protocol version 1.3 detected.
+
+12. Java RMI Registry - Port 1099
+    Service: rmiregistry
+    Registry dump did not return exposed bindings.
+
+13. Ruby DRb - Port 8787
+    Ruby DRb RMI detected.
+    Ruby version: 1.8
+    Path: /usr/lib/ruby/1.8/drb
+
+14. Additional Port - 56054
+    State: Closed during the follow-up scan.
+    No service accepting connections during this test.
+
+ASSESSMENT OBSERVATIONS
+- Multiple legacy network services are exposed.
+- Remote-access and database services increase the attack surface.
+- Legacy encryption algorithms were advertised by SSH.
+- Telnet is an unencrypted remote-access protocol.
+- NFS and RPC services are exposed; NFS export permissions were
+  separately verified during NFS enumeration.
+- DistCC, VNC, IRC, Tomcat, AJP, Java RMI and Ruby DRb require
+  further security assessment.
+- Service detection does not independently prove exploitability.
+- No exploitation was performed during this enumeration phase.
+
+RECOMMENDATIONS
+- Disable unnecessary network services.
+- Restrict remote services to trusted hosts and networks.
+- Replace Telnet with SSH.
+- Upgrade unsupported software and legacy service versions.
+- Apply secure SSH cryptographic configurations.
+- Restrict database access to authorized systems.
+- Review RPC and NFS access controls.
+- Secure VNC authentication and restrict network exposure.
+- Review DistCC, AJP, RMI and DRb configurations.
+- Conduct vulnerability validation within the approved assessment scope.
+
+Enumeration completed in the authorized Metasploitable 2 lab.
+
+15. Bindshell - Port 1524
+    State: Open
+    Nmap identification: Metasploitable root shell
+    Severity: Critical (preliminary)
+    Observation: A root-shell bindshell service is exposed.
+    Authentication and actual privilege level were not independently tested.
+    No connection or shell interaction was performed.
+

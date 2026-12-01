@@ -1,0 +1,39 @@
+DNS ENUMERATION SUMMARY
+
+Target: 192.168.56.101
+DNS Port: 53/UDP
+Detected Software: ISC BIND 9.4.2
+
+1. A RECORD QUERY
+Query: metasploitable.localdomain
+Response: SERVFAIL
+Answer Records: 0
+
+2. NS RECORD QUERY
+Query: metasploitable.localdomain
+Response: SERVFAIL
+Answer Records: 0
+
+3. DNS VERSION DISCLOSURE
+Query: version.bind CH TXT
+Response: NOERROR
+Disclosed Version: BIND 9.4.2
+
+4. DNS ZONE TRANSFER
+Query: AXFR
+Result: Transfer failed
+
+5. SECURITY OBSERVATIONS
+- DNS software version disclosure is enabled.
+- A and NS queries returned SERVFAIL.
+- Zone transfer was unsuccessful.
+- DNS service is reachable on UDP port 53.
+
+CONCLUSION
+The DNS server exposes its software version.
+The tested A and NS queries failed, and the
+attempted zone transfer was unsuccessful.
+Further DNS configuration analysis may be required.
+
+Evidence Source:
+Nmap reconnaissance and dig command outputs.

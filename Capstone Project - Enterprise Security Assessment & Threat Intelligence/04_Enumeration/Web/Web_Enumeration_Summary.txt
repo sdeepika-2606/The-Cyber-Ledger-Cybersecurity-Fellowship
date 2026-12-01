@@ -1,0 +1,61 @@
+WEB ENUMERATION SUMMARY
+
+Target: 192.168.56.101
+Web Port: 80/TCP
+
+1. TECHNOLOGY ENUMERATION
+Apache: 2.2.8 (Ubuntu)
+PHP: 5.2.4-2ubuntu5.10
+WebDAV: Enabled
+HTTP Status: 200 OK
+
+2. DIRECTORY ENUMERATION
+Gobuster discovered:
+- /phpinfo
+- /phpinfo.php
+- /phpMyAdmin/
+- /dav/
+- /twiki/
+- /test/
+- /cgi-bin/ (403 Forbidden)
+- /server-status (403 Forbidden)
+
+3. PHP INFORMATION DISCLOSURE
+PHP version and server configuration details
+were exposed through /phpinfo.php.
+
+4. WEBDAV ENUMERATION
+DAV: 1,2
+Advertised methods include:
+DELETE, COPY, MOVE, PROPFIND,
+PROPPATCH, LOCK and UNLOCK.
+
+5. PHPMyAdmin
+Endpoint: /phpMyAdmin/
+HTTP Status: 200 OK
+Session cookies were issued.
+
+6. HTTP SECURITY HEADERS
+Manual inspection did not observe:
+X-Frame-Options
+X-Content-Type-Options
+Content-Security-Policy
+Strict-Transport-Security
+
+7. SECURITY OBSERVATIONS
+- Legacy Apache and PHP versions.
+- PHP configuration information exposed.
+- Database administration interface accessible.
+- WebDAV methods advertised.
+- Several application directories discovered.
+- Common security headers not observed in the
+  inspected HTTP response.
+
+CONCLUSION
+The web service exposes legacy technologies,
+application directories and PHP configuration
+information. These observations require further
+security assessment and risk prioritisation.
+
+All checks were performed against the authorised
+Metasploitable 2 lab target.

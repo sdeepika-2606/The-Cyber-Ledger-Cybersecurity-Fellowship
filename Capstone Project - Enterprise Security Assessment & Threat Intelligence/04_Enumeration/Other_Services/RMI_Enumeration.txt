@@ -1,0 +1,9 @@
+# Nmap 7.99 scan initiated Sat Nov 28 11:03:24 2026 as: /usr/lib/nmap/nmap --privileged -p 1099 --script rmi-dumpregistry -oN 04_Enumeration/Other_Services/RMI_Enumeration.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0017s latency).
+
+PORT     STATE SERVICE
+1099/tcp open  rmiregistry
+MAC Address: 08:00:27:EB:0E:ED (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Sat Nov 28 11:03:27 2026 -- 1 IP address (1 host up) scanned in 2.75 seconds

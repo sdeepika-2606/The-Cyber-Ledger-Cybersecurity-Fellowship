@@ -1,0 +1,50 @@
+ASSESSMENT OBJECTIVES
+ENTERPRISE SECURITY ASSESSMENT & THREAT INTELLIGENCE
+
+1. PRIMARY OBJECTIVE
+
+To evaluate the security posture of a simulated enterprise
+environment by identifying exposed services, potential
+vulnerabilities, security misconfigurations, and associated risks.
+
+2. TECHNICAL OBJECTIVES
+
+- Discover active hosts within the authorised lab network.
+- Identify open TCP and UDP ports.
+- Detect running services and their versions.
+- Perform network and service enumeration.
+- Investigate DNS and domain-related information.
+- Conduct passive OSINT investigations.
+- Identify publicly exposed technical information.
+- Discover potential security vulnerabilities.
+- Validate findings using safe assessment techniques.
+
+3. SECURITY ANALYSIS OBJECTIVES
+
+- Evaluate the severity of identified vulnerabilities.
+- Determine potential business and technical impacts.
+- Prioritise risks using a risk assessment matrix.
+- Identify security misconfigurations.
+- Recommend suitable mitigation strategies.
+
+4. DOCUMENTATION OBJECTIVES
+
+- Maintain accurate records of assessment activities.
+- Preserve relevant technical command outputs.
+- Collect screenshots for important technical evidence.
+- Prepare structured vulnerability findings.
+- Develop a comprehensive professional security report.
+
+5. EXPECTED RESULTS
+
+The assessment should provide:
+
+- Network reconnaissance findings.
+- OSINT intelligence summary.
+- Attack surface documentation.
+- Service enumeration results.
+- Vulnerability assessment findings.
+- Risk prioritisation matrix.
+- Practical remediation recommendations.
+
+END OF DOCUMENT

@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Date: Sat, 28 Nov 2026 15:34:32 GMT
+Server: Apache/2.2.8 (Ubuntu) DAV/2
+X-Powered-By: PHP/5.2.4-2ubuntu5.10
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: private, max-age=10800, pre-check=10800
+Set-Cookie: phpMyAdmin=7ae51220354a25d9844048bc5ffc7807ff67f985; path=/phpMyAdmin/; HttpOnly
+Set-Cookie: pma_lang=en-utf-8; expires=Mon, 28-Dec-2026 15:34:32 GMT; path=/phpMyAdmin/; httponly
+Set-Cookie: pma_charset=utf-8; expires=Mon, 28-Dec-2026 15:34:32 GMT; path=/phpMyAdmin/; httponly
+Set-Cookie: pma_collation_connection=deleted; expires=Fri, 28-Nov-2025 15:34:31 GMT; path=/phpMyAdmin/; httponly
+Set-Cookie: pma_theme=original; expires=Mon, 28-Dec-2026 15:34:32 GMT; path=/phpMyAdmin/; httponly
+Last-Modified: Tue, 09 Dec 2008 17:24:00 GMT
+Content-Type: text/html; charset=utf-8
+

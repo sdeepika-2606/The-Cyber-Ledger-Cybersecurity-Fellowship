@@ -1,0 +1,13 @@
+# Nmap 7.99 scan initiated Sat Nov 28 10:50:27 2026 as: /usr/lib/nmap/nmap --privileged -p 5900 --script vnc-info -oN 04_Enumeration/Other_Services/VNC_Enumeration.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0025s latency).
+
+PORT     STATE SERVICE
+5900/tcp open  vnc
+| vnc-info: 
+|   Protocol version: 3.3
+|   Security types: 
+|_    VNC Authentication (2)
+MAC Address: 08:00:27:EB:0E:ED (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Sat Nov 28 10:50:30 2026 -- 1 IP address (1 host up) scanned in 2.76 seconds

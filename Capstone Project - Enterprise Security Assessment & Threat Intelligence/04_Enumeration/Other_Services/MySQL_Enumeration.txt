@@ -1,0 +1,17 @@
+# Nmap 7.99 scan initiated Sat Nov 28 10:43:47 2026 as: /usr/lib/nmap/nmap --privileged -p 3306 --script mysql-info -oN 04_Enumeration/Other_Services/MySQL_Enumeration.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0028s latency).
+
+PORT     STATE SERVICE
+3306/tcp open  mysql
+| mysql-info: 
+|   Protocol: 10
+|   Version: 5.0.51a-3ubuntu5
+|   Thread ID: 7
+|   Capabilities flags: 43564
+|   Some Capabilities: Support41Auth, SupportsCompression, SwitchToSSLAfterHandshake, Speaks41ProtocolNew, LongColumnFlag, SupportsTransactions, ConnectWithDatabase
+|   Status: Autocommit
+|_  Salt: A\.jN*$s<p?)P5W9Sw}.
+MAC Address: 08:00:27:EB:0E:ED (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Sat Nov 28 10:43:50 2026 -- 1 IP address (1 host up) scanned in 3.14 seconds

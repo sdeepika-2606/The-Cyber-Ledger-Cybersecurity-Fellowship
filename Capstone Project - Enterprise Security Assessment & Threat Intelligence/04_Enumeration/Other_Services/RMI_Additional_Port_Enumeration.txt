@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Sat Nov 28 11:12:03 2026 as: /usr/lib/nmap/nmap -sV -p 56054 -oN 04_Enumeration/Other_Services/RMI_Additional_Port_Enumeration.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0025s latency).
+
+PORT      STATE  SERVICE VERSION
+56054/tcp closed unknown
+MAC Address: 08:00:27:EB:0E:ED (Oracle VirtualBox virtual NIC)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Nov 28 11:12:06 2026 -- 1 IP address (1 host up) scanned in 2.77 seconds

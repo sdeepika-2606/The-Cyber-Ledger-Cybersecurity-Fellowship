@@ -1,0 +1,78 @@
+CAPSTONE PROJECT
+ENTERPRISE SECURITY ASSESSMENT & THREAT INTELLIGENCE
+
+1. PROJECT OVERVIEW
+
+This project involves conducting a structured security
+assessment of a simulated enterprise environment to identify
+potential security weaknesses, exposed services,
+misconfigurations, and security risks.
+
+2. ASSESSMENT OBJECTIVES
+
+- Identify active hosts in the authorised lab network.
+- Discover exposed network services and open ports.
+- Perform OSINT and domain intelligence research.
+- Enumerate discovered services.
+- Identify and validate potential vulnerabilities.
+- Evaluate security risks.
+- Recommend appropriate security improvements.
+
+3. AUTHORISED ASSESSMENT ENVIRONMENT
+
+Assessment Machine:
+Kali Linux
+
+Target Machine:
+Metasploitable 2
+
+Target IP:
+192.168.56.101 (To be verified before testing)
+
+Network:
+VirtualBox Host-Only Network
+
+4. SCOPE OF ASSESSMENT
+
+- Network host discovery.
+- Port and service scanning.
+- Service version detection.
+- DNS and domain intelligence research.
+- Web technology identification.
+- Security misconfiguration assessment.
+- Vulnerability identification and validation.
+- Risk analysis and remediation planning.
+
+5. OUT OF SCOPE
+
+- Unauthorised external systems.
+- Real-world third-party infrastructure.
+- Denial-of-Service attacks.
+- Destructive exploitation.
+- Unauthorised access to confidential information.
+
+6. ASSESSMENT APPROACH
+
+The assessment will follow five phases:
+
+Phase 01: Assessment Planning
+Phase 02: Reconnaissance
+Phase 03: OSINT & Intelligence Gathering
+Phase 04: Enumeration
+Phase 05: Vulnerability Assessment
+
+7. AUTHORISATION AND SAFETY
+
+All active security testing will be restricted to the
+isolated and authorised VirtualBox lab environment.
+
+Passive OSINT activities will use publicly available
+information and will not involve unauthorised access.
+
+8. EXPECTED OUTCOME
+
+A comprehensive enterprise security assessment report
+containing technical findings, supporting evidence,
+risk prioritisation, and remediation recommendations.
+
+END OF DOCUMENT

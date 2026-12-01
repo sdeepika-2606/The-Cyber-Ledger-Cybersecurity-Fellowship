@@ -1,0 +1,78 @@
+LAB ENVIRONMENT VERIFICATION
+ENTERPRISE SECURITY ASSESSMENT & THREAT INTELLIGENCE
+
+Assessment Date: 28 November 2026
+
+1. KALI LINUX ENVIRONMENT
+
+Operating System: Kali GNU/Linux Rolling
+Kernel Version: 6.19.14+kali-amd64
+Architecture: x86-64
+Virtualization: Oracle VirtualBox
+
+2. NETWORK CONFIGURATION
+
+Interface: eth0
+IP Address: 10.0.2.15
+Network Type: NAT
+
+Interface: eth1
+IP Address: 192.168.56.102
+Network Type: Host-Only
+
+3. TARGET ENVIRONMENT
+
+Target Machine: Metasploitable 2
+Target IP Address: 192.168.56.101
+Virtualization: Oracle VirtualBox
+Network Type: Host-Only
+
+4. CONNECTIVITY VERIFICATION
+
+Command: ping -c 4 192.168.56.101
+
+Result:
+Packets Transmitted: 4
+Packets Received: 4
+Packet Loss: 0%
+
+Status: Successful
+
+5. NETWORK HOST DISCOVERY
+
+Command: sudo nmap -sn 192.168.56.101
+
+Result:
+Target Host: 192.168.56.101
+Host Status: Up
+Latency: 0.0032 seconds
+MAC Address: 08:00:27:EB:0E:ED
+MAC Vendor: Oracle VirtualBox
+
+Status: Successful
+
+6. INITIAL CONNECTIVITY ISSUE
+
+The initial connectivity test failed because the target
+was unreachable.
+
+The Metasploitable 2 network configuration was checked
+and connectivity was subsequently restored.
+
+7. FINAL VERIFICATION STATUS
+
+Kali Linux: Verified
+Metasploitable 2: Verified
+Host-Only Network: Verified
+ICMP Connectivity: Successful
+Nmap Host Discovery: Successful
+
+CONCLUSION
+
+The authorised virtual lab environment is operational.
+Both machines communicate successfully through the
+Host-Only network.
+
+The environment is ready for the next assessment phase.
+
+END OF DOCUMENT

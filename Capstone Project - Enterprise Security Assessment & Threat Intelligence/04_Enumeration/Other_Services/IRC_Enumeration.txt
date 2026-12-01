@@ -1,0 +1,12 @@
+# Nmap 7.99 scan initiated Sat Nov 28 10:57:09 2026 as: /usr/lib/nmap/nmap -sV -p 6667,6697 -oN 04_Enumeration/Other_Services/IRC_Enumeration.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0028s latency).
+
+PORT     STATE SERVICE VERSION
+6667/tcp open  irc     UnrealIRCd
+6697/tcp open  irc     UnrealIRCd
+MAC Address: 08:00:27:EB:0E:ED (Oracle VirtualBox virtual NIC)
+Service Info: Host: irc.Metasploitable.LAN
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Nov 28 10:57:13 2026 -- 1 IP address (1 host up) scanned in 3.82 seconds

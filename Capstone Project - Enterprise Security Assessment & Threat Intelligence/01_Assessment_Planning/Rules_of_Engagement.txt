@@ -1,0 +1,63 @@
+RULES OF ENGAGEMENT (ROE)
+ENTERPRISE SECURITY ASSESSMENT
+
+1. PURPOSE
+
+This document defines the rules and limitations governing
+the security assessment of the simulated enterprise lab.
+
+2. AUTHORISED TARGETS
+
+Assessment Machine: Kali Linux
+Target Machine: Metasploitable 2
+Target IP: 192.168.56.101 (To be verified)
+Network: VirtualBox Host-Only Network
+
+3. PERMITTED ACTIVITIES
+
+- Network discovery.
+- TCP and UDP port scanning.
+- Service and version detection.
+- DNS information gathering.
+- OSINT using publicly available sources.
+- Vulnerability identification.
+- Non-destructive vulnerability validation.
+- Security risk analysis.
+
+4. PROHIBITED ACTIVITIES
+
+- Testing unauthorised systems.
+- Denial-of-Service attacks.
+- Destructive exploitation.
+- Data destruction or modification.
+- Accessing unrelated confidential information.
+- Attacking external infrastructure.
+
+5. TESTING CONDITIONS
+
+- Testing will be performed within the authorised lab.
+- Target connectivity will be verified before scanning.
+- Evidence will be collected for relevant findings.
+- All activities will be documented.
+- Testing will stop if unexpected system impact occurs.
+
+6. EVIDENCE HANDLING
+
+- Store screenshots and outputs in the project evidence folder.
+- Maintain accurate records of commands and results.
+- Do not publish sensitive information.
+- Use collected evidence only for project documentation.
+
+7. RESPONSIBILITY
+
+The assessment will be conducted independently as part
+of the Cyber Ledger Cybersecurity Fellowship.
+
+All testing must remain within the defined authorised scope.
+
+8. CONCLUSION
+
+These rules establish a controlled and safe environment
+for conducting the enterprise security assessment.
+
+END OF DOCUMENT

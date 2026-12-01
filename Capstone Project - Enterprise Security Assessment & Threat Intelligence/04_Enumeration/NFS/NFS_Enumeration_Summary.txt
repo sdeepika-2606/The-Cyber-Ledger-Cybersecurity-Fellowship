@@ -1,0 +1,47 @@
+NFS ENUMERATION SUMMARY
+
+Target: 192.168.56.101
+NFS Port: 2049
+
+1. NFS EXPORT DISCOVERY
+Command: showmount -e
+Result: Root directory (/) exported to all clients (*).
+
+2. RPC SERVICE ENUMERATION
+Command: rpcinfo -p
+Services identified:
+- Portmapper: 111
+- NFS: 2049 (Versions 2, 3, 4)
+- Mountd: 35087/TCP, 60938/UDP
+- Status and NFS lock manager services
+
+3. NFS MOUNT VALIDATION
+Mount: 192.168.56.101:/
+Mount Point: /mnt/metasploitable_nfs
+Mount Mode: Read-only
+Result: Successful
+
+4. DIRECTORY INSPECTION
+Accessible directories include:
+- /etc
+- /home
+- /root
+- /var
+- /usr
+- /tmp
+
+5. SECURITY OBSERVATIONS
+- Root filesystem is exported to all clients.
+- NFS access is not restricted at the export-list level.
+- Remote read-only access to the root filesystem was confirmed.
+- No files were modified or deleted.
+
+CONCLUSION
+The NFS export configuration exposes the target's
+root filesystem to remote clients. This represents
+a significant access-control weakness.
+
+RECOMMENDATION
+Restrict NFS exports to authorized client IPs.
+Export only necessary directories and apply
+appropriate read/write and root-squash controls.

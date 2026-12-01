@@ -1,0 +1,25 @@
+
+; <<>> DiG 9.20.23-1-Debian <<>> @192.168.56.101 version.bind CH TXT
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 61284
+;; flags: qr aa rd; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 1
+;; WARNING: recursion requested but not available
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; QUESTION SECTION:
+;version.bind.			CH	TXT
+
+;; ANSWER SECTION:
+version.bind.		0	CH	TXT	"9.4.2"
+
+;; AUTHORITY SECTION:
+version.bind.		0	CH	NS	version.bind.
+
+;; Query time: 4 msec
+;; SERVER: 192.168.56.101#53(192.168.56.101) (UDP)
+;; WHEN: Sat Nov 28 10:23:20 EST 2026
+;; MSG SIZE  rcvd: 73
+

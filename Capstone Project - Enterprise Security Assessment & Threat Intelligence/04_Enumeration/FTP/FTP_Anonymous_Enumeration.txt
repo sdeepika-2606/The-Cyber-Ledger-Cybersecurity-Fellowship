@@ -1,0 +1,15 @@
+MANUAL FTP VERIFICATION
+
+FTP Server: vsftpd 2.3.4
+Target: 192.168.56.101
+Username: anonymous
+Password: Blank
+Login Status: Successful (230)
+Remote Directory: /
+Directory Listing: Only . and ..
+Exposed Files: None observed
+
+Conclusion:
+Anonymous FTP authentication is enabled.
+However, no user files were visible in the
+root directory during this inspection.

@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Sat Nov 28 10:44:59 2026 as: /usr/lib/nmap/nmap -sV -p 5432 -oN 04_Enumeration/Other_Services/PostgreSQL_Enumeration.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0011s latency).
+
+PORT     STATE SERVICE    VERSION
+5432/tcp open  postgresql PostgreSQL DB 8.3.0 - 8.3.7
+MAC Address: 08:00:27:EB:0E:ED (Oracle VirtualBox virtual NIC)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Nov 28 10:45:11 2026 -- 1 IP address (1 host up) scanned in 11.46 seconds
